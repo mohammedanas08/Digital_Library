@@ -1,0 +1,20 @@
+[
+    {
+        "isbn": "2qw345",
+        "title": "Rock",
+        "author": "mahesh",
+        "is_issued": false
+    },
+    {
+        "isbn": "2qwer56",
+        "title": "Paper",
+        "author": "Rajan",
+        "is_issued": false
+    },
+    {
+        "isbn": "2qw345",
+        "title": "Rock",
+        "author": "mahesh",
+        "is_issued": false
+    }
+]
